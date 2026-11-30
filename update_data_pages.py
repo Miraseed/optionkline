@@ -227,6 +227,10 @@ def fetch_futures_quote_sina(symbol="nf_I0"):
         if len(f) < 18:
             return None
         close = float(f[5])
+        if close <= 0:
+            # 午休等时段新浪"最新价"字段会返回0, 用买一价兜底(仍是有效盘口价),
+            # 避免铁矿石在 11:30-13:30 期间整根当日K线缺失
+            close = float(f[6] or 0)
         open_p = float(f[2])
         high = float(f[3])
         low = float(f[4])
