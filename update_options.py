@@ -545,13 +545,19 @@ def run_one(code, cfg):
 
 
 def main():
+    from concurrent.futures import ThreadPoolExecutor, as_completed
     failed = []
-    for code, cfg in OPTION_TARGETS.items():
-        try:
-            run_one(code, cfg)
-        except Exception as e:
-            failed.append(code)
-            print(f"  [{code}] 失败: {str(e)[:80]}")
+    # 6 个标的并发抓取: 串行时上交所 4 个 ETF 期权会吃掉全部超时预算,
+    # 导致排在后面的科创50/中证1000/铁矿石永远轮不到(2026-12-02 现象)。
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        futs = {ex.submit(run_one, code, cfg): code for code, cfg in OPTION_TARGETS.items()}
+        for fut in as_completed(futs):
+            code = futs[fut]
+            try:
+                fut.result()
+            except Exception as e:
+                failed.append(code)
+                print(f"  [{code}] 失败: {str(e)[:80]}")
     if failed:
         print(f"[期权] 失败标的: {failed}")
     # 期权快照更新后重算复盘报告, 让 IV/HV 等提示反映本轮最新数据
