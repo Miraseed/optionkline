@@ -175,9 +175,34 @@ def next_months(n=6):
     return out
 
 
+def sse_expiry_fallback(month):
+    """上交所ETF期权到期日规则: 合约月第4个周三(遇节假日顺延)。
+    仅在 expire_day 接口失败时兜底, 用于保证每个有效月份都有到期日。"""
+    y, m = int(month[:4]), int(month[4:])
+    first = datetime(y, m, 1).date()
+    offset = (2 - first.weekday()) % 7      # 当月第一个周三
+    return first + timedelta(days=offset + 21)
+
+
 def fetch_sse_option(code, sse_sym):
     calls_all, puts_all, expiries = {}, {}, []
+    today = bj_now().date()
     for m in next_months(6):
+        exp_date = None
+        try:
+            ed = ak.option_sse_expire_day_sina(trade_date=m, symbol=sse_sym)
+            if ed is not None and len(ed) > 0 and ed[0]:
+                exp_date = str(ed[0])[:10]
+        except Exception:
+            exp_date = None
+        try:
+            exp = datetime.strptime(exp_date, "%Y-%m-%d").date()
+        except Exception:
+            exp = sse_expiry_fallback(m)
+            exp_date = exp.isoformat()
+        if exp < today:
+            # 已到期月份(行情源偶尔仍返回旧合约), 直接跳过, 避免 near_month 指向无到期日的月份
+            continue
         try:
             c = ak.option_sse_codes_sina(symbol="看涨期权", trade_date=m, underlying=code)
             p = ak.option_sse_codes_sina(symbol="看跌期权", trade_date=m, underlying=code)
@@ -189,13 +214,7 @@ def fetch_sse_option(code, sse_sym):
             calls_all[str(r["期权代码"])] = m
         for _, r in p.iterrows():
             puts_all[str(r["期权代码"])] = m
-        try:
-            ed = ak.option_sse_expire_day_sina(trade_date=m, symbol=sse_sym)
-            if ed and ed[0]:
-                expiries.append({"month": m, "expiry": str(ed[0]),
-                                 "days_left": (datetime.strptime(str(ed[0]), "%Y-%m-%d").date() - bj_now().date()).days})
-        except Exception:
-            pass
+        expiries.append({"month": m, "expiry": exp_date, "days_left": (exp - today).days})
     if not calls_all:
         raise RuntimeError("no sse contracts")
 
@@ -374,6 +393,11 @@ def pick_atm_iv(term_structure):
 
 
 def assemble_from_chains(code, months, chains, iv_source):
+    # 只保留到期日可解析且未到期的月份, 防止 expiries/near_month 出现 None 导致前端显示 "null天"
+    months = [ym for ym in months
+              if chains.get(ym) and chains[ym].get("expiry")
+              and chains[ym].get("days_left") is not None
+              and chains[ym]["days_left"] >= 0]
     spot = underlying_spot(code)
     term, expiries = [], []
     for ym in months:

@@ -38,7 +38,7 @@ jobs:
         run: python update_data_pages.py
 
       - name: Run options update (IV/PCR/微笑/期限结构, 失败/超时均不阻断)
-        run: timeout 240 python update_options.py || true
+        run: timeout 600 python update_options.py || true
 
       - name: Commit and push changes
         run: |
