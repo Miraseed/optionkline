@@ -14,6 +14,7 @@ import math
 import os
 import re
 import sys
+import time
 from datetime import datetime, timedelta
 
 import akshare as ak
@@ -252,11 +253,17 @@ def fetch_szse_quotes(codes):
     out = {}
     for i in range(0, len(codes), 60):
         chunk = codes[i:i + 60]
-        try:
-            r = requests.get("https://hq.sinajs.cn/list=" + ",".join("sz" + c for c in chunk),
-                             headers={"Referer": "https://finance.sina.com.cn"}, timeout=15)
-            r.encoding = "gbk"
-        except Exception:
+        r = None
+        for attempt in range(3):
+            try:
+                r = requests.get("https://hq.sinajs.cn/list=" + ",".join("sz" + c for c in chunk),
+                                 headers={"Referer": "https://finance.sina.com.cn"}, timeout=15)
+                r.encoding = "gbk"
+                break
+            except Exception:
+                r = None
+                time.sleep(1.0 * (attempt + 1))
+        if r is None:
             continue
         for line in r.text.splitlines():
             m = re.search(r'hq_str_sz(\d{8})="([^"]*)"', line)
@@ -274,7 +281,16 @@ def fetch_szse_quotes(codes):
 def fetch_szse_option(code):
     """深交所ETF期权(创业板ETF 159915): 合约主表取 option_current_day_szse,
     实时价/成交量用新浪报价, IV 用 BS 反推(ETF期权为欧式)。"""
-    df = ak.option_current_day_szse()
+    df = None
+    for attempt in range(3):
+        try:
+            df = ak.option_current_day_szse()
+            if df is not None and not df.empty:
+                break
+        except Exception:
+            df = None
+            if attempt < 2:
+                time.sleep(1.5 * (attempt + 1))
     if df is None or df.empty:
         raise RuntimeError("no szse contracts")
     sub = df[df["合约代码"].astype(str).str.startswith(code)]
