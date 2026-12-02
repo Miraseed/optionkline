@@ -19060,14 +19060,14 @@
   {
     "date": "2026-12-02",
     "open": 1.46,
-    "high": 1.484,
+    "high": 1.495,
     "low": 1.445,
-    "close": 1.469,
-    "volume": 4044282978,
+    "close": 1.477,
+    "volume": 7863306015,
     "risk_score": 3,
-    "intraday_up": 0.022743,
+    "intraday_up": 0.030324,
     "intraday_down": -0.004135,
-    "close_change": 0.012405,
-    "pct5y": 83.9
+    "close_change": 0.017919,
+    "pct5y": 84.5
   }
 ]
