@@ -3057,14 +3057,14 @@
   {
     "date": "2026-12-04",
     "open": 1.473,
-    "high": 1.489,
+    "high": 1.49,
     "low": 1.467,
-    "close": 1.488,
-    "volume": 484006400,
-    "risk_score": 0,
-    "intraday_up": 0.010862,
+    "close": 1.483,
+    "volume": 692367000,
+    "risk_score": -1,
+    "intraday_up": 0.011541,
     "intraday_down": -0.004073,
-    "close_change": 0.010183,
-    "pct5y": 72.5
+    "close_change": 0.006789,
+    "pct5y": 72.0
   }
 ]

@@ -18228,14 +18228,14 @@
   {
     "date": "2026-12-04",
     "open": 26890.69,
-    "high": 27191.74,
+    "high": 27570.93,
     "low": 26853.86,
-    "close": 27065.43,
-    "volume": 2087523068,
-    "risk_score": -1,
-    "intraday_up": 0.017412,
+    "close": 27523.77,
+    "volume": 3699520207,
+    "risk_score": 0,
+    "intraday_up": 0.031599,
     "intraday_down": 0.004769,
-    "close_change": 0.012686,
-    "pct5y": 88.8
+    "close_change": 0.029835,
+    "pct5y": 89.3
   }
 ]

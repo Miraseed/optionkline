@@ -2215,14 +2215,14 @@
     "date": "2026-12-31",
     "open": 665.0,
     "high": 669.0,
-    "low": 660.5,
-    "close": 663.0,
-    "volume": 167401,
+    "low": 646.0,
+    "close": 651.0,
+    "volume": 342392,
     "risk_score": -2,
     "intraday_up": 0.005259,
-    "intraday_down": -0.007513,
-    "close_change": -0.003757,
-    "adj_close": 663.0,
-    "pct5y": 54.5
+    "intraday_down": -0.029301,
+    "close_change": -0.021788,
+    "adj_close": 651.0,
+    "pct5y": 49.5
   }
 ]
