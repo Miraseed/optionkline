@@ -12,10 +12,12 @@
 import json
 import math
 import os
+import re
 import sys
 from datetime import datetime, timedelta
 
 import akshare as ak
+import requests
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.join(BASE_DIR, "kline_data")
@@ -32,6 +34,7 @@ OPTION_TARGETS = {
     "510300": {"ex": "sse", "sse_sym": "300ETF"},
     "510500": {"ex": "sse", "sse_sym": "500ETF"},
     "588000": {"ex": "sse", "sse_sym": "科创50"},
+    "159915": {"ex": "szse"},
     "000852": {"ex": "cffex"},
     "I0": {"ex": "dce"},
 }
@@ -241,6 +244,83 @@ def fetch_sse_option(code, sse_sym):
             continue
 
     return build_snapshot(code, expiries, calls_all, puts_all, greeks, iv_source="sina_greeks")
+
+
+# ============ 深交所: 合约主表 + 新浪实时报价, IV 用 BS 反推 ============
+def fetch_szse_quotes(codes):
+    """批量拉取深交所期权实时报价(新浪, sz+8位合约编码), 返回 {code: {price, vol}}"""
+    out = {}
+    for i in range(0, len(codes), 60):
+        chunk = codes[i:i + 60]
+        try:
+            r = requests.get("https://hq.sinajs.cn/list=" + ",".join("sz" + c for c in chunk),
+                             headers={"Referer": "https://finance.sina.com.cn"}, timeout=15)
+            r.encoding = "gbk"
+        except Exception:
+            continue
+        for line in r.text.splitlines():
+            m = re.search(r'hq_str_sz(\d{8})="([^"]*)"', line)
+            if not m:
+                continue
+            f = m.group(2).split(",")
+            if len(f) < 9:
+                continue
+            price = to_float(f[3])
+            out[m.group(1)] = {"price": price if price and price > 0 else None,
+                               "vol": to_float(f[8]) or 0}
+    return out
+
+
+def fetch_szse_option(code):
+    """深交所ETF期权(创业板ETF 159915): 合约主表取 option_current_day_szse,
+    实时价/成交量用新浪报价, IV 用 BS 反推(ETF期权为欧式)。"""
+    df = ak.option_current_day_szse()
+    if df is None or df.empty:
+        raise RuntimeError("no szse contracts")
+    sub = df[df["合约代码"].astype(str).str.startswith(code)]
+    if sub.empty:
+        raise RuntimeError("no szse contracts")
+    S = underlying_spot(code)
+    if not S:
+        raise RuntimeError("no underlying spot")
+    today = bj_now().date()
+    rows = []
+    for _, r in sub.iterrows():
+        try:
+            exp = datetime.strptime(str(r["到期日"])[:10], "%Y-%m-%d").date()
+        except Exception:
+            continue
+        days = (exp - today).days
+        if days < 0:
+            continue
+        rows.append({
+            "code": str(r["合约编码"]), "k": to_float(r["行权价"]),
+            "is_call": str(r["合约类型"]).strip() == "认购",
+            "exp": exp, "days": days,
+            "oi": to_float(r["合约总持仓"]) or 0,
+        })
+    if not rows:
+        raise RuntimeError("no szse contracts")
+    quotes = fetch_szse_quotes([x["code"] for x in rows])
+    months_out, chains = [], {}
+    for x in rows:
+        if not x["k"]:
+            continue
+        q = quotes.get(x["code"]) or {}
+        price = q.get("price")
+        T = max(x["days"], 0) / 365.0
+        iv = implied_vol(price, S, x["k"], T, RISK_FREE, x["is_call"])
+        ym = x["exp"].strftime("%Y%m")
+        ch = chains.setdefault(ym, {"expiry": x["exp"].isoformat(), "days_left": x["days"],
+                                    "calls": [], "puts": []})
+        item = {"k": x["k"], "price": price, "iv": iv, "vol": q.get("vol", 0),
+                "oi": x["oi"], "code": x["code"]}
+        (ch["calls"] if x["is_call"] else ch["puts"]).append(item)
+        if ym not in months_out:
+            months_out.append(ym)
+    if not months_out:
+        raise RuntimeError("no szse chains")
+    return assemble_from_chains(code, months_out, chains, iv_source="bs")
 
 
 # ============ 中金所/大商所: T型报价 + BS反推IV ============
@@ -523,6 +603,8 @@ def append_history(code, snap):
 def run_one(code, cfg):
     if cfg["ex"] == "sse":
         snap = fetch_sse_option(code, cfg["sse_sym"])
+    elif cfg["ex"] == "szse":
+        snap = fetch_szse_option(code)
     elif cfg["ex"] == "cffex":
         snap = fetch_cffex_option(code)
     else:
