@@ -213,8 +213,8 @@
     "name": "中证1000",
     "daily": {
       "date": "2026-12-03",
-      "open": 6265.6686,
-      "high": 6381.2866,
+      "open": 6265.669,
+      "high": 6381.287,
       "low": 6264.0709,
       "close": 6315.7909,
       "volume": 203038480,
@@ -227,12 +227,12 @@
     "weekly": {
       "date": "2026-12-04",
       "open": 6035.92,
-      "high": 6381.2866,
+      "high": 6381.287,
       "low": 5982.97,
       "close": 6315.7909,
       "volume": 72618977980,
       "risk_score": 0,
-      "intraday_up": 0.066586,
+      "intraday_up": 0.066587,
       "intraday_down": 1.1e-05,
       "close_change": 0.055639,
       "pct5y": 39.7
@@ -240,7 +240,7 @@
     "monthly": {
       "date": "2026-12-31",
       "open": 6218.748,
-      "high": 6381.2866,
+      "high": 6381.287,
       "low": 6145.314,
       "close": 6315.7909,
       "volume": 45143225080,
@@ -383,89 +383,89 @@
   "SPX": {
     "name": "标普500指数",
     "daily": {
-      "date": "2026-12-02",
-      "open": 7390.68,
-      "high": 7427.36,
-      "low": 7381.75,
-      "close": 7401.26,
-      "volume": 2947009304,
+      "date": "2026-12-03",
+      "open": 7356.76,
+      "high": 7414.31,
+      "low": 7345.47,
+      "close": 7411.14,
+      "volume": 1252113373,
       "risk_score": 1,
-      "intraday_up": 0.003128,
-      "intraday_down": -0.003032,
-      "close_change": -0.000397,
-      "pct5y": 90.4
+      "intraday_up": 0.001763,
+      "intraday_down": -0.007538,
+      "close_change": 0.001335,
+      "pct5y": 90.8
     },
     "weekly": {
       "date": "2026-12-04",
       "open": 7328.27,
       "high": 7427.36,
       "low": 7304.94,
-      "close": 7401.26,
-      "volume": 10898896682,
+      "close": 7411.14,
+      "volume": 12151010055,
       "risk_score": 0,
       "intraday_up": 0.017797,
       "intraday_down": 0.001021,
-      "close_change": 0.01422,
-      "pct5y": 90.4
+      "close_change": 0.015574,
+      "pct5y": 90.8
     },
     "monthly": {
       "date": "2026-12-31",
       "open": 7368.47,
       "high": 7427.36,
-      "low": 7350.23,
-      "close": 7401.26,
-      "volume": 6333006132,
+      "low": 7345.47,
+      "close": 7411.14,
+      "volume": 7585119505,
       "risk_score": -1,
       "intraday_up": 0.01125,
-      "intraday_down": 0.000749,
-      "close_change": 0.007697,
-      "pct5y": 90.4
+      "intraday_down": 0.000101,
+      "close_change": 0.009042,
+      "pct5y": 90.8
     }
   },
   "NDX": {
     "name": "纳斯达克100指数",
     "daily": {
-      "date": "2026-12-02",
-      "open": 27374.31,
-      "high": 27511.24,
-      "low": 27202.12,
-      "close": 27367.56,
-      "volume": 1381623366,
+      "date": "2026-12-03",
+      "open": 27307.98,
+      "high": 27719.81,
+      "low": 27260.34,
+      "close": 27674.3,
+      "volume": 761711020,
       "risk_score": 2,
-      "intraday_up": -0.000455,
-      "intraday_down": -0.011686,
-      "close_change": -0.005675,
-      "pct5y": 89.2
+      "intraday_up": 0.012871,
+      "intraday_down": -0.003918,
+      "close_change": 0.011208,
+      "pct5y": 89.4
     },
     "weekly": {
       "date": "2026-12-04",
       "open": 26890.69,
-      "high": 27570.93,
+      "high": 27719.81,
       "low": 26853.86,
-      "close": 27367.56,
-      "volume": 5081143573,
-      "risk_score": -1,
-      "intraday_up": 0.031599,
+      "close": 27674.3,
+      "volume": 5842854593,
+      "risk_score": 0,
+      "intraday_up": 0.03717,
       "intraday_down": 0.004769,
-      "close_change": 0.02399,
-      "pct5y": 89.2
+      "close_change": 0.035467,
+      "pct5y": 89.4
     },
     "monthly": {
       "date": "2026-12-31",
       "open": 27203.94,
-      "high": 27570.93,
+      "high": 27719.81,
       "low": 27103.39,
-      "close": 27367.56,
-      "volume": 2993620505,
+      "close": 27674.3,
+      "volume": 3755331525,
       "risk_score": -2,
-      "intraday_up": 0.018677,
+      "intraday_up": 0.024178,
       "intraday_down": 0.001403,
-      "close_change": 0.011163,
-      "pct5y": 89.2
+      "close_change": 0.022496,
+      "pct5y": 89.4
     }
   },
   "_meta": {
-    "generated_at": "2026-12-03 17:12:41",
+    "generated_at": "2026-12-04 01:16:00",
     "failed_codes": []
   }
 }

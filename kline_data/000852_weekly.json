@@ -8075,12 +8075,12 @@
   {
     "date": "2026-12-04",
     "open": 6035.92,
-    "high": 6381.2866,
+    "high": 6381.287,
     "low": 5982.97,
     "close": 6315.7909,
     "volume": 72618977980,
     "risk_score": 0,
-    "intraday_up": 0.066586,
+    "intraday_up": 0.066587,
     "intraday_down": 1.1e-05,
     "close_change": 0.055639,
     "pct5y": 39.7
