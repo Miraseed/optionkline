@@ -5761,14 +5761,14 @@
   {
     "date": "2026-12-31",
     "open": 7368.47,
-    "high": 7417.36,
+    "high": 7427.36,
     "low": 7350.23,
-    "close": 7404.2,
-    "volume": 3385996828,
+    "close": 7401.26,
+    "volume": 6333006132,
     "risk_score": -1,
-    "intraday_up": 0.009889,
+    "intraday_up": 0.01125,
     "intraday_down": 0.000749,
-    "close_change": 0.008097,
-    "pct5y": 90.6
+    "close_change": 0.007697,
+    "pct5y": 90.4
   }
 ]

@@ -2147,14 +2147,14 @@
   {
     "date": "2026-12-31",
     "open": 6.552,
-    "high": 6.665,
+    "high": 6.699,
     "low": 6.503,
-    "close": 6.605,
-    "volume": 1110978400,
+    "close": 6.639,
+    "volume": 1442901333,
     "risk_score": 0,
-    "intraday_up": 0.010614,
+    "intraday_up": 0.01577,
     "intraday_down": -0.01395,
-    "close_change": 0.001516,
-    "pct5y": 64.5
+    "close_change": 0.006672,
+    "pct5y": 65.4
   }
 ]

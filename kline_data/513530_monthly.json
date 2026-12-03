@@ -732,12 +732,12 @@
     "open": 1.475,
     "high": 1.49,
     "low": 1.47,
-    "close": 1.483,
-    "volume": 482868900,
+    "close": 1.482,
+    "volume": 698849800,
     "risk_score": -1,
     "intraday_up": 0.010169,
     "intraday_down": -0.00339,
-    "close_change": 0.005424,
-    "pct5y": 72.0
+    "close_change": 0.004746,
+    "pct5y": 71.8
   }
 ]

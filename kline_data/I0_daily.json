@@ -44676,15 +44676,15 @@
   {
     "date": "2026-12-03",
     "open": 653.5,
-    "high": 655.5,
-    "low": 653.0,
-    "close": 654.5,
-    "volume": 11811,
+    "high": 657.5,
+    "low": 650.0,
+    "close": 655.0,
+    "volume": 144017,
     "risk_score": 1,
-    "intraday_up": 0.00306,
-    "intraday_down": -0.000765,
-    "close_change": 0.00153,
-    "adj_close": 654.5,
-    "pct5y": 58.8
+    "intraday_up": 0.006121,
+    "intraday_down": -0.005356,
+    "close_change": 0.002295,
+    "adj_close": 655.0,
+    "pct5y": 59.0
   }
 ]
