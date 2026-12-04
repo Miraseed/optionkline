@@ -120890,13 +120890,13 @@
     "date": "2026-12-04",
     "open": 7351.69,
     "high": 7372.14,
-    "low": 7302.13,
-    "close": 7313.53,
-    "volume": 902364936,
+    "low": 7269.2,
+    "close": 7297.07,
+    "volume": 3153024254,
     "risk_score": 0,
     "intraday_up": -0.004569,
-    "intraday_down": -0.014022,
-    "close_change": -0.012483,
+    "intraday_down": -0.018469,
+    "close_change": -0.014706,
     "pct5y": 88.8
   }
 ]
