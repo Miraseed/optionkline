@@ -9662,13 +9662,13 @@
     "date": "2026-12-04",
     "open": 4.145,
     "high": 4.195,
-    "low": 4.103,
-    "close": 4.129,
-    "volume": 6618458593,
+    "low": 4.069,
+    "close": 4.08,
+    "volume": 10498465166,
     "risk_score": 0,
     "intraday_up": 0.007929,
-    "intraday_down": -0.014176,
-    "close_change": -0.007929,
-    "pct5y": 70.0
+    "intraday_down": -0.022345,
+    "close_change": -0.019702,
+    "pct5y": 68.0
   }
 ]

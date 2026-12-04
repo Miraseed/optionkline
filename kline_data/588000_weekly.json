@@ -4021,12 +4021,12 @@
     "open": 1.448,
     "high": 1.513,
     "low": 1.407,
-    "close": 1.459,
-    "volume": 34912722350,
+    "close": 1.442,
+    "volume": 43809462907,
     "risk_score": 3,
     "intraday_up": 0.045612,
     "intraday_down": -0.027643,
-    "close_change": 0.008293,
-    "pct5y": 83.4
+    "close_change": -0.003455,
+    "pct5y": 82.1
   }
 ]

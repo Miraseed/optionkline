@@ -9154,14 +9154,14 @@
   {
     "date": "2026-12-04",
     "open": 6.41,
-    "high": 6.699,
+    "high": 6.723,
     "low": 6.331,
-    "close": 6.639,
-    "volume": 2403009241,
-    "risk_score": 1,
-    "intraday_up": 0.046065,
+    "close": 6.445,
+    "volume": 3645600700,
+    "risk_score": -1,
+    "intraday_up": 0.049813,
     "intraday_down": -0.011399,
-    "close_change": 0.036696,
-    "pct5y": 65.4
+    "close_change": 0.006402,
+    "pct5y": 63.0
   }
 ]
