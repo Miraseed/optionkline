@@ -2216,13 +2216,13 @@
     "open": 665.0,
     "high": 669.0,
     "low": 646.0,
-    "close": 654.5,
-    "volume": 780070,
+    "close": 649.0,
+    "volume": 1044316,
     "risk_score": -1,
     "intraday_up": 0.005259,
     "intraday_down": -0.029301,
-    "close_change": -0.016529,
-    "adj_close": 654.5,
-    "pct5y": 58.7
+    "close_change": -0.024793,
+    "adj_close": 649.0,
+    "pct5y": 56.4
   }
 ]
