@@ -38377,15 +38377,15 @@
   },
   {
     "date": "2026-12-08",
-    "open": 5982.4752,
-    "high": 6169.7879,
+    "open": 5982.475,
+    "high": 6186.0881,
     "low": 5942.9629,
-    "close": 6169.7879,
-    "volume": 131592725,
+    "close": 6175.0593,
+    "volume": 208977550,
     "risk_score": 0,
-    "intraday_up": 0.031695,
+    "intraday_up": 0.03442,
     "intraday_down": -0.006234,
-    "close_change": 0.031695,
-    "pct5y": 33.2
+    "close_change": 0.032576,
+    "pct5y": 33.3
   }
 ]
