@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-10",
+  "session": "day",
+  "generated_at": "2026-12-10 06:37:08",
+  "items": [
+    {
+      "code": "510050",
+      "name": "上证50ETF",
+      "spot": 2.891,
+      "chg": 0.001386,
+      "ratings": {
+        "daily": 0,
+        "weekly": 1,
+        "monthly": 1
+      },
+      "changes": {
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 0
+      },
+      "jump": false,
+      "iv": {
+        "atm_iv": 12.98,
+        "iv_hv_ratio": 0.972,
+        "iv_pct": 12,
+        "iv_pct_n": 2879,
+        "pcr_vol": 0.742,
+        "pcr_oi": null,
+        "days_left": 13
+      }
+    },
+    {
+      "code": "510300",
+      "name": "沪深300ETF",
+      "spot": 4.069,
+      "chg": -0.004648,
+      "ratings": {
+        "daily": 0,
+        "weekly": 0,
+        "monthly": -1
+      },
+      "changes": {
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 2
+      },
+      "jump": true,
+      "iv": {
+        "atm_iv": 17.82,
+        "iv_hv_ratio": 0.865,
+        "iv_pct": 59,
+        "iv_pct_n": 1691,
+        "pcr_vol": 0.776,
+        "pcr_oi": null,
+        "days_left": 13
+      }
+    },
+    {
+      "code": "588000",
+      "name": "科创50ETF",
+      "spot": 1.463,
+      "chg": 0.010359,
+      "ratings": {
+        "daily": 1,
+        "weekly": 3,
+        "monthly": 0
+      },
+      "changes": {
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 2
+      },
+      "jump": true,
+      "iv": {
+        "atm_iv": 51.67,
+        "iv_hv_ratio": 0.739,
+        "iv_pct": 91,
+        "iv_pct_n": 856,
+        "pcr_vol": 0.806,
+        "pcr_oi": null,
+        "days_left": 13
+      }
+    },
+    {
+      "code": "159915",
+      "name": "创业板ETF",
+      "spot": 2.32,
+      "chg": -0.012766,
+      "ratings": {
+        "daily": -2,
+        "weekly": 0,
+        "monthly": -3
+      },
+      "changes": {
+        "daily": -1,
+        "weekly": 2,
+        "monthly": 0
+      },
+      "jump": true,
+      "iv": {
+        "atm_iv": 47.21,
+        "iv_hv_ratio": 0.861,
+        "iv_pct": null,
+        "iv_pct_n": 7,
+        "pcr_vol": 0.637,
+        "pcr_oi": 0.462,
+        "days_left": 13
+      }
+    },
+    {
+      "code": "510500",
+      "name": "中证500ETF",
+      "spot": 6.532,
+      "chg": -0.004116,
+      "ratings": {
+        "daily": 0,
+        "weekly": 2,
+        "monthly": 0
+      },
+      "changes": {
+        "daily": -1,
+        "weekly": 3,
+        "monthly": 2
+      },
+      "jump": true,
+      "iv": {
+        "atm_iv": 31.7,
+        "iv_hv_ratio": 0.751,
+        "iv_pct": 96,
+        "iv_pct_n": 1027,
+        "pcr_vol": 1.077,
+        "pcr_oi": null,
+        "days_left": 13
+      }
+    },
+    {
+      "code": "000852",
+      "name": "中证1000",
+      "spot": 6115.9225,
+      "chg": -0.009577,
+      "ratings": {
+        "daily": -1,
+        "weekly": 1,
+        "monthly": -1
+      },
+      "changes": {
+        "daily": -1,
+        "weekly": 4,
+        "monthly": 2
+      },
+      "jump": true,
+      "iv": {
+        "atm_iv": 36.73,
+        "iv_hv_ratio": 0.746,
+        "iv_pct": 96,
+        "iv_pct_n": 1066,
+        "pcr_vol": null,
+        "pcr_oi": 0.692,
+        "days_left": 8
+      }
+    },
+    {
+      "code": "I0",
+      "name": "铁矿石主连",
+      "spot": 651.0,
+      "chg": 0.012442,
+      "ratings": {
+        "daily": 0,
+        "weekly": 1,
+        "monthly": -1
+      },
+      "changes": {
+        "daily": 0,
+        "weekly": 1,
+        "monthly": 2
+      },
+      "jump": true,
+      "iv": {
+        "atm_iv": 16.88,
+        "iv_hv_ratio": 0.97,
+        "iv_pct": 11,
+        "iv_pct_n": 1695,
+        "pcr_vol": null,
+        "pcr_oi": 1.232,
+        "days_left": 6
+      }
+    },
+    {
+      "code": "510880",
+      "name": "红利ETF",
+      "spot": 3.423,
+      "chg": -0.002041,
+      "ratings": {
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 0
+      },
+      "changes": {
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 0
+      },
+      "jump": false
+    },
+    {
+      "code": "513530",
+      "name": "港股通红利ETF",
+      "spot": 1.47,
+      "chg": -0.004739,
+      "ratings": {
+        "daily": 0,
+        "weekly": -1,
+        "monthly": -1
+      },
+      "changes": {
+        "daily": 0,
+        "weekly": 0,
+        "monthly": 1
+      },
+      "jump": false
+    },
+    {
+      "code": "SPX",
+      "name": "标普500指数",
+      "spot": 7258.07,
+      "chg": 0.000136,
+      "ratings": {
+        "daily": 0,
+        "weekly": 1,
+        "monthly": -2
+      },
+      "changes": {
+        "daily": 0,
+        "weekly": 2,
+        "monthly": 0
+      },
+      "jump": true
+    },
+    {
+      "code": "NDX",
+      "name": "纳斯达克100指数",
+      "spot": 26852.44,
+      "chg": 0.006034,
+      "ratings": {
+        "daily": 0,
+        "weekly": 1,
+        "monthly": -3
+      },
+      "changes": {
+        "daily": 1,
+        "weekly": 2,
+        "monthly": 0
+      },
+      "jump": true
+    }
+  ],
+  "alerts": [
+    "上证50ETF IV 处历史低位 (分位 12%, 样本2879天)",
+    "沪深300ETF 月评级跳变 -3→-1",
+    "科创50ETF 权利金偏宜 (IV/HV 0.739)",
+    "科创50ETF IV 处历史高位 (分位 91%, 样本856天)",
+    "科创50ETF 月评级跳变 -2→+0",
+    "创业板ETF 周评级跳变 -2→+0",
+    "中证500ETF 权利金偏宜 (IV/HV 0.751)",
+    "中证500ETF IV 处历史高位 (分位 96%, 样本1027天)",
+    "中证500ETF 周评级跳变 -1→+2",
+    "中证500ETF 月评级跳变 -2→+0",
+    "中证1000 权利金偏宜 (IV/HV 0.746)",
+    "中证1000 IV 处历史高位 (分位 96%, 样本1066天)",
+    "中证1000 周评级跳变 -3→+1",
+    "中证1000 月评级跳变 -3→-1",
+    "铁矿石主连 IV 处历史低位 (分位 11%, 样本1695天)",
+    "铁矿石主连 期权近月 6 天后到期 (末日轮, IV失真)",
+    "铁矿石主连 月评级跳变 -3→-1",
+    "标普500指数 周评级跳变 -1→+1",
+    "纳斯达克100指数 周评级跳变 -1→+1"
+  ]
+}

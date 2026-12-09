@@ -4188,15 +4188,15 @@
   {
     "date": "2026-12-09",
     "open": 643.5,
-    "high": 644.0,
+    "high": 652.5,
     "low": 641.0,
-    "close": 643.0,
-    "volume": 53632,
+    "close": 651.0,
+    "volume": 206677,
     "risk_score": 0,
-    "intraday_up": 0.001555,
+    "intraday_up": 0.014774,
     "intraday_down": -0.00311,
-    "close_change": 0.0,
-    "adj_close": 643.0,
-    "pct5y": 53.8
+    "close_change": 0.012442,
+    "adj_close": 651.0,
+    "pct5y": 57.3
   }
 ]

@@ -2344,12 +2344,12 @@
     "open": 2.516,
     "high": 2.544,
     "low": 2.283,
-    "close": 2.35,
-    "volume": 34271882793,
-    "risk_score": -2,
+    "close": 2.32,
+    "volume": 37831593976,
+    "risk_score": -3,
     "intraday_up": -0.005084,
     "intraday_down": -0.107157,
-    "close_change": -0.080954,
-    "pct5y": 56.6
+    "close_change": -0.092687,
+    "pct5y": 54.0
   }
 ]

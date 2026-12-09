@@ -1,18 +1,5 @@
 [
   {
-    "date": "2025-09-10",
-    "open": 6.817489,
-    "high": 6.884747,
-    "low": 6.775574,
-    "close": 6.826261,
-    "volume": 121572485,
-    "risk_score": 0,
-    "intraday_up": 0.008136,
-    "intraday_down": -0.00785,
-    "close_change": -0.000428,
-    "pct5y": 79.2
-  },
-  {
     "date": "2025-09-11",
     "open": 6.823337,
     "high": 7.046558,
@@ -3898,5 +3885,18 @@
     "intraday_down": -0.00658,
     "close_change": 0.027573,
     "pct5y": 64.1
+  },
+  {
+    "date": "2026-12-09",
+    "open": 6.516,
+    "high": 6.569,
+    "low": 6.459,
+    "close": 6.532,
+    "volume": 487547643,
+    "risk_score": 0,
+    "intraday_up": 0.001525,
+    "intraday_down": -0.015246,
+    "close_change": -0.004116,
+    "pct5y": 63.9
   }
 ]

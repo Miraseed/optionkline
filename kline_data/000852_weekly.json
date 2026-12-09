@@ -8090,12 +8090,12 @@
     "open": 6015.369,
     "high": 6186.088,
     "low": 5937.009,
-    "close": 6175.059,
-    "volume": 40642628800,
-    "risk_score": 2,
+    "close": 6115.9225,
+    "volume": 40829385624,
+    "risk_score": 1,
     "intraday_up": 0.019125,
     "intraday_down": -0.02191,
-    "close_change": 0.017308,
-    "pct5y": 33.3
+    "close_change": 0.007565,
+    "pct5y": 30.0
   }
 ]

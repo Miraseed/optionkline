@@ -9988,12 +9988,12 @@
     "open": 2.345,
     "high": 2.377,
     "low": 2.283,
-    "close": 2.35,
-    "volume": 10961920921,
+    "close": 2.32,
+    "volume": 14521632104,
     "risk_score": 0,
     "intraday_up": 0.002954,
     "intraday_down": -0.036709,
-    "close_change": -0.008439,
-    "pct5y": 56.6
+    "close_change": -0.021097,
+    "pct5y": 54.0
   }
 ]
