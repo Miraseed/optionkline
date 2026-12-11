@@ -3072,12 +3072,12 @@
     "open": 1.466,
     "high": 1.479,
     "low": 1.463,
-    "close": 1.469,
-    "volume": 908846654,
-    "risk_score": -1,
+    "close": 1.475,
+    "volume": 968781654,
+    "risk_score": 0,
     "intraday_up": 0.00818,
     "intraday_down": -0.002727,
-    "close_change": 0.001363,
-    "pct5y": 70.2
+    "close_change": 0.005453,
+    "pct5y": 71.4
   }
 ]

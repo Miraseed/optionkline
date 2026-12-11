@@ -3891,12 +3891,12 @@
     "open": 1.476,
     "high": 1.565,
     "low": 1.462,
-    "close": 1.491,
-    "volume": 7358631402,
-    "risk_score": 2,
+    "close": 1.47,
+    "volume": 9520530021,
+    "risk_score": 1,
     "intraday_up": 0.06972,
     "intraday_down": -0.000684,
-    "close_change": 0.019139,
-    "pct5y": 85.7
+    "close_change": 0.004785,
+    "pct5y": 84.2
   }
 ]

@@ -8088,14 +8088,14 @@
   {
     "date": "2026-12-11",
     "open": 6015.369,
-    "high": 6284.1296,
+    "high": 6284.13,
     "low": 5937.009,
-    "close": 6175.7434,
-    "volume": 59489629828,
+    "close": 6188.0958,
+    "volume": 59534774878,
     "risk_score": 2,
     "intraday_up": 0.035276,
     "intraday_down": -0.02191,
-    "close_change": 0.01742,
-    "pct5y": 33.4
+    "close_change": 0.019455,
+    "pct5y": 34.0
   }
 ]
