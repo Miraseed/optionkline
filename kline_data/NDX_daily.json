@@ -87956,5 +87956,18 @@
     "intraday_down": -0.033733,
     "close_change": -0.032486,
     "pct5y": 86.6
+  },
+  {
+    "date": "2026-12-11",
+    "open": 26015.51,
+    "high": 26496.61,
+    "low": 25946.83,
+    "close": 26312.85,
+    "volume": 1880803138,
+    "risk_score": -1,
+    "intraday_up": 0.01988,
+    "intraday_down": -0.001281,
+    "close_change": 0.012807,
+    "pct5y": 87.1
   }
 ]

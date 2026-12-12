@@ -1550,13 +1550,13 @@
     "date": "2026-12-11",
     "open": 7259.1,
     "high": 7287.51,
-    "low": 7038.67,
-    "close": 7046.57,
-    "volume": 12616928058,
+    "low": 7029.13,
+    "close": 7066.17,
+    "volume": 16255421145,
     "risk_score": 0,
     "intraday_up": -0.00131,
-    "intraday_down": -0.035411,
-    "close_change": -0.034329,
-    "pct5y": 87.0
+    "intraday_down": -0.036719,
+    "close_change": -0.031643,
+    "pct5y": 87.1
   }
 ]
