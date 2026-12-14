@@ -10,6 +10,12 @@ on:
     # 夜盘收盘后: UTC 15:10 = 北京 23:10（铁矿石 21:00-23:00）
     - cron: '10 15 * * 1-5'
   workflow_dispatch:
+  # 外部看门狗触发: 更新 trigger/refresh.txt 即可拉起本工作流
+  # (GitHub 自带 schedule 在部分时段会整段不触发, 这是兜底通道)
+  push:
+    branches: [main]
+    paths:
+      - "trigger/**"
 
 permissions:
   contents: write

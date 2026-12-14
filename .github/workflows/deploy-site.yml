@@ -17,6 +17,7 @@ on:
       - "update_data_pages.py"
       - "update_options.py"
       - ".github/workflows/deploy-site.yml"
+      - "trigger/**"
 permissions:
   contents: read
   pages: write
