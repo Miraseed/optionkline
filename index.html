@@ -446,6 +446,7 @@ let allData = {};       // {code: {daily:[], weekly:[], monthly:[]}}  仅已加�
 let fullLoaded = {};    // {code:true} 该标的日线全量是否已后台补全
 let fullLoadAbort = null;   // 正在后台拉取的全量K线(切换标的时中止, 让出带宽)
 let fullLoadTimer = null;
+let lastRealtimeData = null;   // 最近一次实时报价, 替换K线数组后需要重放, 防止当日临时柱被覆盖
 let summaryData = {};   // {code: {name, daily:{最后一根}, weekly, monthly}}  轻量摘要, 秒开总览
 let peData = {};        // {code: [{date, pe_ttm, quantile}]}
 let peLatest = {};      // {code: {pe_ttm, percentile}}
@@ -819,6 +820,7 @@ async function fetchAllRealtime() {
 
 function applyRealtimeToData(rtData) {
   let updated = false;
+  if (rtData && Object.keys(rtData).length) lastRealtimeData = rtData;
   const today = bjDateStr();   // 按北京时间取日期，避免 UTC 跨日错位
   for (const u of UNDERLYINGS) {
     const rt = rtData[u.code];
@@ -1037,6 +1039,7 @@ async function loadCodeData(code, noCache, force) {
     const first = currentPeriod;
     // 1) 当前周期优先: 单个小文件到达即出图, 不再等待另外两个周期
     try { obj[first] = await loadJSON(recentUrl(code, first), noCache, 15000); } catch (e) {}
+    if (lastRealtimeData) applyRealtimeToData(lastRealtimeData);   // 预览可能早于实时报价, 重放当日柱
     if (currentCode === code) { renderDetail(); renderChart(); }
     // 2) 其余周期后台补(体积小, 失败不阻塞)
     await Promise.all(PERIODS.filter(p => p !== first).map(async p => {
@@ -1044,6 +1047,7 @@ async function loadCodeData(code, noCache, force) {
         const d = await loadJSON(recentUrl(code, p), noCache, 15000);
         if (allData[code]) {
           allData[code][p] = d;
+          if (lastRealtimeData) applyRealtimeToData(lastRealtimeData);
           if (currentCode === code && currentPeriod === p) { renderDetail(); renderChart(); }
         }
       } catch (e) {}
@@ -1061,11 +1065,13 @@ async function loadCodeData(code, noCache, force) {
           if (allData[code] && d && d.length) {
             allData[code].daily = d;
             fullLoaded[code] = true;
+            if (lastRealtimeData) applyRealtimeToData(lastRealtimeData);   // 全量替换后补回当日柱
             if (currentCode === code) { renderDetail(); renderChart(); }
           }
           const w = await loadJSON(fullUrl(code, "weekly"), false, 30000, ctrl.signal);
           if (allData[code] && w && w.length) {
             allData[code].weekly = w;
+            if (lastRealtimeData) applyRealtimeToData(lastRealtimeData);
             if (currentCode === code && currentPeriod === "weekly") { renderDetail(); renderChart(); }
           }
         } catch (e) { /* 超时/切走中止: 下次选中再试 */ }
