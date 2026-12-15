@@ -14459,13 +14459,13 @@
     "date": "2026-12-18",
     "open": 2.864,
     "high": 2.876,
-    "low": 2.847,
-    "close": 2.852,
-    "volume": 616525400,
+    "low": 2.846,
+    "close": 2.846,
+    "volume": 814685900,
     "risk_score": 0,
     "intraday_up": 0.002091,
-    "intraday_down": -0.008014,
-    "close_change": -0.006272,
-    "pct5y": 74.4
+    "intraday_down": -0.008362,
+    "close_change": -0.008362,
+    "pct5y": 73.3
   }
 ]

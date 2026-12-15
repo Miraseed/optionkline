@@ -68916,13 +68916,13 @@
     "date": "2026-12-15",
     "open": 2.853,
     "high": 2.862,
-    "low": 2.847,
-    "close": 2.852,
-    "volume": 215395000,
+    "low": 2.846,
+    "close": 2.846,
+    "volume": 413555500,
     "risk_score": 0,
     "intraday_up": -0.000698,
-    "intraday_down": -0.005936,
-    "close_change": -0.00419,
-    "pct5y": 74.4
+    "intraday_down": -0.006285,
+    "close_change": -0.006285,
+    "pct5y": 73.3
   }
 ]
