@@ -13236,14 +13236,14 @@
   {
     "date": "2026-12-18",
     "open": 3.402,
-    "high": 3.454,
+    "high": 3.47,
     "low": 3.401,
-    "close": 3.45,
-    "volume": 162941800,
+    "close": 3.456,
+    "volume": 320929301,
     "risk_score": 1,
-    "intraday_up": 0.012309,
+    "intraday_up": 0.016999,
     "intraday_down": -0.003224,
-    "close_change": 0.011137,
-    "pct5y": 99.2
+    "close_change": 0.012896,
+    "pct5y": 99.3
   }
 ]

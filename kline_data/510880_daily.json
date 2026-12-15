@@ -62870,14 +62870,27 @@
   {
     "date": "2026-12-14",
     "open": 3.402,
-    "high": 3.454,
+    "high": 3.465,
     "low": 3.401,
-    "close": 3.45,
-    "volume": 162941800,
+    "close": 3.455,
+    "volume": 244156900,
     "risk_score": 1,
-    "intraday_up": 0.012309,
+    "intraday_up": 0.015533,
     "intraday_down": -0.003224,
-    "close_change": 0.011137,
-    "pct5y": 99.2
+    "close_change": 0.012603,
+    "pct5y": 99.3
+  },
+  {
+    "date": "2026-12-15",
+    "open": 3.443,
+    "high": 3.47,
+    "low": 3.44,
+    "close": 3.456,
+    "volume": 76772401,
+    "risk_score": 0,
+    "intraday_up": 0.004342,
+    "intraday_down": -0.004342,
+    "close_change": 0.000289,
+    "pct5y": 99.3
   }
 ]
