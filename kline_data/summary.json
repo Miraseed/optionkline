@@ -385,41 +385,41 @@
     "daily": {
       "date": "2026-12-16",
       "open": 6929.51,
-      "high": 6953.93,
+      "high": 6993.77,
       "low": 6885.91,
-      "close": 6940.25,
-      "volume": 1544564591,
-      "risk_score": -2,
-      "intraday_up": 0.008772,
+      "close": 6974.08,
+      "volume": 3910135936,
+      "risk_score": -1,
+      "intraday_up": 0.014551,
       "intraday_down": -0.001095,
-      "close_change": 0.006788,
-      "pct5y": 85.4
+      "close_change": 0.011695,
+      "pct5y": 86.3
     },
     "weekly": {
       "date": "2026-12-18",
       "open": 7081.46,
       "high": 7126.6,
       "low": 6885.91,
-      "close": 6940.25,
-      "volume": 8481772418,
+      "close": 6974.08,
+      "volume": 10847343763,
       "risk_score": -3,
       "intraday_up": 0.008552,
       "intraday_down": -0.02551,
-      "close_change": -0.01782,
-      "pct5y": 85.4
+      "close_change": -0.013033,
+      "pct5y": 86.3
     },
     "monthly": {
       "date": "2026-12-31",
       "open": 7368.47,
       "high": 7427.36,
       "low": 6885.91,
-      "close": 6940.25,
-      "volume": 37299983586,
+      "close": 6974.08,
+      "volume": 39665554931,
       "risk_score": -3,
       "intraday_up": 0.01125,
       "intraday_down": -0.062469,
-      "close_change": -0.055071,
-      "pct5y": 85.4
+      "close_change": -0.050465,
+      "pct5y": 86.3
     }
   },
   "NDX": {
@@ -427,45 +427,45 @@
     "daily": {
       "date": "2026-12-16",
       "open": 26119.1,
-      "high": 26130.51,
+      "high": 26359.29,
       "low": 25786.48,
-      "close": 26029.68,
-      "volume": 833705510,
-      "risk_score": -1,
-      "intraday_up": 0.015626,
+      "close": 26252.68,
+      "volume": 1797402978,
+      "risk_score": 0,
+      "intraday_up": 0.024518,
       "intraday_down": 0.002254,
-      "close_change": 0.011707,
-      "pct5y": 86.7
+      "close_change": 0.020374,
+      "pct5y": 87.0
     },
     "weekly": {
       "date": "2026-12-18",
       "open": 26348.99,
       "high": 26700.73,
       "low": 25725.86,
-      "close": 26029.68,
-      "volume": 3899853857,
-      "risk_score": -2,
+      "close": 26252.68,
+      "volume": 4863551325,
+      "risk_score": -1,
       "intraday_up": 0.014741,
       "intraday_down": -0.022308,
-      "close_change": -0.010762,
-      "pct5y": 86.7
+      "close_change": -0.002287,
+      "pct5y": 87.0
     },
     "monthly": {
       "date": "2026-12-31",
       "open": 27203.94,
       "high": 27747.08,
       "low": 25725.86,
-      "close": 26029.68,
-      "volume": 18022349653,
+      "close": 26252.68,
+      "volume": 18986047121,
       "risk_score": -3,
       "intraday_up": 0.025185,
       "intraday_down": -0.049494,
-      "close_change": -0.038268,
-      "pct5y": 86.7
+      "close_change": -0.030029,
+      "pct5y": 87.0
     }
   },
   "_meta": {
-    "generated_at": "2026-12-17 02:07:58",
+    "generated_at": "2026-12-17 06:37:51",
     "failed_codes": []
   }
 }

@@ -87999,14 +87999,14 @@
   {
     "date": "2026-12-16",
     "open": 26119.1,
-    "high": 26130.51,
+    "high": 26359.29,
     "low": 25786.48,
-    "close": 26029.68,
-    "volume": 833705510,
-    "risk_score": -1,
-    "intraday_up": 0.015626,
+    "close": 26252.68,
+    "volume": 1797402978,
+    "risk_score": 0,
+    "intraday_up": 0.024518,
     "intraday_down": 0.002254,
-    "close_change": 0.011707,
-    "pct5y": 86.7
+    "close_change": 0.020374,
+    "pct5y": 87.0
   }
 ]
