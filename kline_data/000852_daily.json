@@ -38456,14 +38456,14 @@
   {
     "date": "2026-12-16",
     "open": 6149.9938,
-    "high": 6195.4231,
+    "high": 6271.2912,
     "low": 6129.751,
-    "close": 6187.4989,
-    "volume": 94801747,
+    "close": 6192.5371,
+    "volume": 179644361,
     "risk_score": 1,
-    "intraday_up": -3e-05,
+    "intraday_up": 0.012215,
     "intraday_down": -0.01063,
-    "close_change": -0.001309,
-    "pct5y": 34.2
+    "close_change": -0.000496,
+    "pct5y": 34.6
   }
 ]

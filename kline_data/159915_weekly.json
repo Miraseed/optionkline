@@ -9999,14 +9999,14 @@
   {
     "date": "2026-12-18",
     "open": 2.357,
-    "high": 2.371,
+    "high": 2.409,
     "low": 2.305,
-    "close": 2.361,
-    "volume": 7793472144,
+    "close": 2.378,
+    "volume": 10208185477,
     "risk_score": -2,
-    "intraday_up": 0.014115,
+    "intraday_up": 0.030368,
     "intraday_down": -0.014115,
-    "close_change": 0.009837,
-    "pct5y": 58.1
+    "close_change": 0.017109,
+    "pct5y": 59.5
   }
 ]

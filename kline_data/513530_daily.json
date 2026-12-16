@@ -14653,14 +14653,14 @@
   {
     "date": "2026-12-16",
     "open": 1.451,
-    "high": 1.456,
+    "high": 1.457,
     "low": 1.447,
-    "close": 1.454,
-    "volume": 207018241,
+    "close": 1.455,
+    "volume": 265004741,
     "risk_score": 0,
-    "intraday_up": -0.000686,
+    "intraday_up": 0.0,
     "intraday_down": -0.006863,
-    "close_change": -0.002059,
-    "pct5y": 69.5
+    "close_change": -0.001373,
+    "pct5y": 69.8
   }
 ]
