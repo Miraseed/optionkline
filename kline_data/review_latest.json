@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
-  "session": "night",
-  "generated_at": "2026-12-17 22:31:10",
+  "date": "2026-12-18",
+  "session": "day",
+  "generated_at": "2026-12-18 03:44:39",
   "items": [
     {
       "code": "510050",
@@ -23,10 +23,10 @@
         "atm_iv": 12.43,
         "iv_hv_ratio": 0.893,
         "iv_pct": 8,
-        "iv_pct_n": 2885,
+        "iv_pct_n": 2886,
         "pcr_vol": 0.755,
         "pcr_oi": null,
-        "days_left": 6
+        "days_left": 5
       }
     },
     {
@@ -49,10 +49,10 @@
         "atm_iv": 16.93,
         "iv_hv_ratio": 0.835,
         "iv_pct": 48,
-        "iv_pct_n": 1697,
+        "iv_pct_n": 1698,
         "pcr_vol": 0.895,
         "pcr_oi": null,
-        "days_left": 6
+        "days_left": 5
       }
     },
     {
@@ -75,10 +75,10 @@
         "atm_iv": 44.67,
         "iv_hv_ratio": 0.666,
         "iv_pct": 84,
-        "iv_pct_n": 862,
+        "iv_pct_n": 863,
         "pcr_vol": 0.73,
         "pcr_oi": null,
-        "days_left": 6
+        "days_left": 5
       }
     },
     {
@@ -98,13 +98,13 @@
       },
       "jump": true,
       "iv": {
-        "atm_iv": 38.18,
-        "iv_hv_ratio": 0.745,
+        "atm_iv": 38.65,
+        "iv_hv_ratio": 0.754,
         "iv_pct": null,
-        "iv_pct_n": 13,
+        "iv_pct_n": 14,
         "pcr_vol": 0.499,
-        "pcr_oi": 0.481,
-        "days_left": 6
+        "pcr_oi": 0.478,
+        "days_left": 5
       }
     },
     {
@@ -127,10 +127,10 @@
         "atm_iv": 27.58,
         "iv_hv_ratio": 0.682,
         "iv_pct": 89,
-        "iv_pct_n": 1033,
+        "iv_pct_n": 1034,
         "pcr_vol": 0.88,
         "pcr_oi": null,
-        "days_left": 6
+        "days_left": 5
       }
     },
     {
@@ -150,13 +150,13 @@
       },
       "jump": true,
       "iv": {
-        "atm_iv": 29.9,
-        "iv_hv_ratio": 0.644,
-        "iv_pct": 87,
-        "iv_pct_n": 1072,
+        "atm_iv": 30.43,
+        "iv_hv_ratio": 0.656,
+        "iv_pct": 88,
+        "iv_pct_n": 1073,
         "pcr_vol": null,
         "pcr_oi": 0.696,
-        "days_left": 1
+        "days_left": 0
       }
     },
     {
@@ -176,13 +176,13 @@
       },
       "jump": false,
       "iv": {
-        "atm_iv": 24.02,
-        "iv_hv_ratio": 1.624,
-        "iv_pct": 51,
-        "iv_pct_n": 1701,
+        "atm_iv": 24.33,
+        "iv_hv_ratio": 1.645,
+        "iv_pct": 52,
+        "iv_pct_n": 1702,
         "pcr_vol": null,
-        "pcr_oi": 1.922,
-        "days_left": 32
+        "pcr_oi": 1.938,
+        "days_left": 31
       }
     },
     {
@@ -222,16 +222,16 @@
     {
       "code": "SPX",
       "name": "标普500指数",
-      "spot": 6974.08,
-      "chg": 0.0,
+      "spot": 7178.76,
+      "chg": 0.029349,
       "ratings": {
-        "daily": -1,
-        "weekly": -3,
+        "daily": 1,
+        "weekly": -1,
         "monthly": -3
       },
       "changes": {
-        "daily": 0,
-        "weekly": -3,
+        "daily": 2,
+        "weekly": -1,
         "monthly": -1
       },
       "jump": true
@@ -239,43 +239,45 @@
     {
       "code": "NDX",
       "name": "纳斯达克100指数",
-      "spot": 26252.68,
-      "chg": 0.0,
+      "spot": 27299.33,
+      "chg": 0.039868,
       "ratings": {
-        "daily": 1,
-        "weekly": -1,
-        "monthly": -3
+        "daily": 2,
+        "weekly": 1,
+        "monthly": -2
       },
       "changes": {
-        "daily": 1,
-        "weekly": -1,
-        "monthly": 0
+        "daily": 2,
+        "weekly": 1,
+        "monthly": 1
       },
-      "jump": false
+      "jump": true
     }
   ],
   "alerts": [
-    "上证50ETF IV 处历史低位 (分位 8%, 样本2885天)",
-    "上证50ETF 期权近月 6 天后到期 (末日轮, IV失真)",
-    "沪深300ETF 期权近月 6 天后到期 (末日轮, IV失真)",
+    "上证50ETF IV 处历史低位 (分位 8%, 样本2886天)",
+    "上证50ETF 期权近月 5 天后到期 (末日轮, IV失真)",
+    "沪深300ETF 期权近月 5 天后到期 (末日轮, IV失真)",
     "沪深300ETF 月评级跳变 -3→-1",
     "科创50ETF 权利金偏宜 (IV/HV 0.666)",
-    "科创50ETF IV 处历史高位 (分位 84%, 样本862天)",
-    "科创50ETF 期权近月 6 天后到期 (末日轮, IV失真)",
+    "科创50ETF IV 处历史高位 (分位 84%, 样本863天)",
+    "科创50ETF 期权近月 5 天后到期 (末日轮, IV失真)",
     "科创50ETF 周评级跳变 +3→+0",
     "科创50ETF 月评级跳变 -2→+0",
-    "创业板ETF 权利金偏宜 (IV/HV 0.745)",
-    "创业板ETF 期权近月 6 天后到期 (末日轮, IV失真)",
+    "创业板ETF 权利金偏宜 (IV/HV 0.754)",
+    "创业板ETF 期权近月 5 天后到期 (末日轮, IV失真)",
     "创业板ETF 周评级跳变 +0→-2",
     "中证500ETF 权利金偏宜 (IV/HV 0.682)",
-    "中证500ETF IV 处历史高位 (分位 89%, 样本1033天)",
-    "中证500ETF 期权近月 6 天后到期 (末日轮, IV失真)",
+    "中证500ETF IV 处历史高位 (分位 89%, 样本1034天)",
+    "中证500ETF 期权近月 5 天后到期 (末日轮, IV失真)",
     "中证500ETF 月评级跳变 -2→+0",
-    "中证1000 权利金偏宜 (IV/HV 0.644)",
-    "中证1000 IV 处历史高位 (分位 87%, 样本1072天)",
-    "中证1000 期权近月 1 天后到期 (末日轮, IV失真)",
+    "中证1000 权利金偏宜 (IV/HV 0.656)",
+    "中证1000 IV 处历史高位 (分位 88%, 样本1073天)",
+    "中证1000 期权近月 0 天后到期 (末日轮, IV失真)",
     "中证1000 月评级跳变 -3→-1",
-    "铁矿石主连 权利金偏贵 (IV/HV 1.624)",
-    "标普500指数 周评级跳变 +0→-3"
+    "铁矿石主连 权利金偏贵 (IV/HV 1.645)",
+    "标普500指数 日评级跳变 -1→+1",
+    "纳斯达克100指数 日评级跳变 +0→+2",
+    "纳斯达克100指数 日+周共振风险 (日+2/周+1)"
   ]
 }
