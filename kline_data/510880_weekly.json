@@ -13238,12 +13238,12 @@
     "open": 3.402,
     "high": 3.47,
     "low": 3.401,
-    "close": 3.43,
-    "volume": 549358680,
+    "close": 3.45,
+    "volume": 636429580,
     "risk_score": 1,
     "intraday_up": 0.016999,
     "intraday_down": -0.003224,
-    "close_change": 0.005275,
-    "pct5y": 98.1
+    "close_change": 0.011137,
+    "pct5y": 99.0
   }
 ]
