@@ -25080,13 +25080,13 @@
     "date": "2026-12-25",
     "open": 7345.25,
     "high": 7366.67,
-    "low": 7316.62,
-    "close": 7349.16,
-    "volume": 2973489878,
+    "low": 7291.71,
+    "close": 7292.15,
+    "volume": 3340364785,
     "risk_score": 0,
     "intraday_up": 0.008949,
-    "intraday_down": 0.002094,
-    "close_change": 0.006551,
-    "pct5y": 89.2
+    "intraday_down": -0.001318,
+    "close_change": -0.001257,
+    "pct5y": 88.5
   }
 ]

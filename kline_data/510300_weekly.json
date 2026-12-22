@@ -9701,13 +9701,13 @@
     "date": "2026-12-25",
     "open": 4.074,
     "high": 4.09,
-    "low": 4.063,
-    "close": 4.065,
-    "volume": 1134223421,
+    "low": 4.027,
+    "close": 4.032,
+    "volume": 5975147876,
     "risk_score": 0,
     "intraday_up": 0.002943,
-    "intraday_down": -0.003678,
-    "close_change": -0.003188,
-    "pct5y": 68.0
+    "intraday_down": -0.012506,
+    "close_change": -0.01128,
+    "pct5y": 66.7
   }
 ]

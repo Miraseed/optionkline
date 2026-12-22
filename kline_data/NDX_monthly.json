@@ -4203,12 +4203,12 @@
     "open": 27203.94,
     "high": 28038.6,
     "low": 25725.86,
-    "close": 27897.92,
-    "volume": 25813202724,
-    "risk_score": -1,
+    "close": 27398.24,
+    "volume": 26095289310,
+    "risk_score": -2,
     "intraday_up": 0.035956,
     "intraday_down": -0.049494,
-    "close_change": 0.030758,
-    "pct5y": 89.6
+    "close_change": 0.012296,
+    "pct5y": 88.8
   }
 ]

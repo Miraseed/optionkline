@@ -44854,5 +44854,19 @@
     "close_change": -0.015224,
     "adj_close": 614.5,
     "pct5y": 41.3
+  },
+  {
+    "date": "2026-12-22",
+    "open": 615.0,
+    "high": 623.5,
+    "low": 614.5,
+    "close": 618.5,
+    "volume": 236154,
+    "risk_score": -1,
+    "intraday_up": 0.014646,
+    "intraday_down": 0.0,
+    "close_change": 0.006509,
+    "adj_close": 618.5,
+    "pct5y": 42.9
   }
 ]
