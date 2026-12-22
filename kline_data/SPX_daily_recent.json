@@ -3889,14 +3889,14 @@
   {
     "date": "2026-12-22",
     "open": 7313.68,
-    "high": 7317.05,
-    "low": 7291.71,
-    "close": 7292.15,
-    "volume": 366874907,
+    "high": 7319.7,
+    "low": 7277.36,
+    "close": 7311.84,
+    "volume": 1703722921,
     "risk_score": 2,
-    "intraday_up": -0.004369,
-    "intraday_down": -0.007817,
-    "close_change": -0.007757,
-    "pct5y": 88.5
+    "intraday_up": -0.004009,
+    "intraday_down": -0.00977,
+    "close_change": -0.005078,
+    "pct5y": 88.8
   }
 ]

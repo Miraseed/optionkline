@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "session": "night",
-  "generated_at": "2026-12-22 23:09:29",
+  "date": "2026-12-23",
+  "session": "day",
+  "generated_at": "2026-12-23 04:51:30",
   "items": [
     {
       "code": "510050",
@@ -23,10 +23,10 @@
         "atm_iv": 11.57,
         "iv_hv_ratio": 0.853,
         "iv_pct": 5,
-        "iv_pct_n": 2888,
+        "iv_pct_n": 2889,
         "pcr_vol": 0.775,
         "pcr_oi": null,
-        "days_left": 1
+        "days_left": 0
       }
     },
     {
@@ -49,10 +49,10 @@
         "atm_iv": 14.93,
         "iv_hv_ratio": 0.741,
         "iv_pct": 24,
-        "iv_pct_n": 1700,
+        "iv_pct_n": 1701,
         "pcr_vol": 0.653,
         "pcr_oi": null,
-        "days_left": 1
+        "days_left": 0
       }
     },
     {
@@ -75,10 +75,10 @@
         "atm_iv": 39.69,
         "iv_hv_ratio": 0.589,
         "iv_pct": 75,
-        "iv_pct_n": 865,
+        "iv_pct_n": 866,
         "pcr_vol": 0.791,
         "pcr_oi": null,
-        "days_left": 1
+        "days_left": 0
       }
     },
     {
@@ -98,13 +98,13 @@
       },
       "jump": true,
       "iv": {
-        "atm_iv": 33.36,
-        "iv_hv_ratio": 0.658,
+        "atm_iv": 33.83,
+        "iv_hv_ratio": 0.667,
         "iv_pct": null,
-        "iv_pct_n": 16,
+        "iv_pct_n": 17,
         "pcr_vol": 0.824,
         "pcr_oi": 0.355,
-        "days_left": 1
+        "days_left": 0
       }
     },
     {
@@ -127,10 +127,10 @@
         "atm_iv": 25.48,
         "iv_hv_ratio": 0.667,
         "iv_pct": 79,
-        "iv_pct_n": 1036,
+        "iv_pct_n": 1037,
         "pcr_vol": 1.063,
         "pcr_oi": null,
-        "days_left": 1
+        "days_left": 0
       }
     },
     {
@@ -150,13 +150,13 @@
       },
       "jump": true,
       "iv": {
-        "atm_iv": 28.5,
-        "iv_hv_ratio": 0.662,
-        "iv_pct": 84,
-        "iv_pct_n": 1075,
+        "atm_iv": 29.11,
+        "iv_hv_ratio": 0.677,
+        "iv_pct": 85,
+        "iv_pct_n": 1076,
         "pcr_vol": null,
         "pcr_oi": 0.805,
-        "days_left": 24
+        "days_left": 23
       }
     },
     {
@@ -176,13 +176,13 @@
       },
       "jump": false,
       "iv": {
-        "atm_iv": 20.76,
-        "iv_hv_ratio": 1.353,
-        "iv_pct": 33,
-        "iv_pct_n": 1704,
+        "atm_iv": 21.15,
+        "iv_hv_ratio": 1.379,
+        "iv_pct": 35,
+        "iv_pct_n": 1705,
         "pcr_vol": null,
         "pcr_oi": 1.717,
-        "days_left": 27
+        "days_left": 26
       }
     },
     {
@@ -222,8 +222,8 @@
     {
       "code": "SPX",
       "name": "标普500指数",
-      "spot": 7292.15,
-      "chg": -0.007757,
+      "spot": 7311.84,
+      "chg": -0.005078,
       "ratings": {
         "daily": 2,
         "weekly": 0,
@@ -239,8 +239,8 @@
     {
       "code": "NDX",
       "name": "纳斯达克100指数",
-      "spot": 27398.24,
-      "chg": -0.017911,
+      "spot": 27494.51,
+      "chg": -0.01446,
       "ratings": {
         "daily": 2,
         "weekly": 1,
@@ -255,24 +255,24 @@
     }
   ],
   "alerts": [
-    "上证50ETF IV 处历史低位 (分位 5%, 样本2888天)",
-    "上证50ETF 期权近月 1 天后到期 (末日轮, IV失真)",
+    "上证50ETF IV 处历史低位 (分位 5%, 样本2889天)",
+    "上证50ETF 期权近月 0 天后到期 (末日轮, IV失真)",
     "沪深300ETF 权利金偏宜 (IV/HV 0.741)",
-    "沪深300ETF 期权近月 1 天后到期 (末日轮, IV失真)",
+    "沪深300ETF 期权近月 0 天后到期 (末日轮, IV失真)",
     "沪深300ETF 月评级跳变 -3→-1",
     "科创50ETF 权利金偏宜 (IV/HV 0.589)",
-    "科创50ETF 期权近月 1 天后到期 (末日轮, IV失真)",
+    "科创50ETF 期权近月 0 天后到期 (末日轮, IV失真)",
     "科创50ETF 日评级跳变 +0→-3",
     "科创50ETF 月评级跳变 -2→+0",
     "科创50ETF 日+周共振机会 (日-3/周-1)",
-    "创业板ETF 权利金偏宜 (IV/HV 0.658)",
-    "创业板ETF 期权近月 1 天后到期 (末日轮, IV失真)",
+    "创业板ETF 权利金偏宜 (IV/HV 0.667)",
+    "创业板ETF 期权近月 0 天后到期 (末日轮, IV失真)",
     "创业板ETF 日评级跳变 +1→-1",
     "中证500ETF 权利金偏宜 (IV/HV 0.667)",
-    "中证500ETF 期权近月 1 天后到期 (末日轮, IV失真)",
+    "中证500ETF 期权近月 0 天后到期 (末日轮, IV失真)",
     "中证500ETF 月评级跳变 -2→+0",
-    "中证1000 权利金偏宜 (IV/HV 0.662)",
-    "中证1000 IV 处历史高位 (分位 84%, 样本1075天)",
+    "中证1000 权利金偏宜 (IV/HV 0.677)",
+    "中证1000 IV 处历史高位 (分位 85%, 样本1076天)",
     "中证1000 月评级跳变 -3→-1",
     "纳斯达克100指数 日+周共振风险 (日+2/周+1)"
   ]
