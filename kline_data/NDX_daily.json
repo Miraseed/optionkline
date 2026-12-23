@@ -88064,14 +88064,14 @@
   {
     "date": "2026-12-23",
     "open": 27488.59,
-    "high": 27688.69,
+    "high": 27810.79,
     "low": 27413.82,
-    "close": 27671.61,
-    "volume": 198942976,
+    "close": 27805.72,
+    "volume": 840476146,
     "risk_score": 2,
-    "intraday_up": 0.005828,
+    "intraday_up": 0.010263,
     "intraday_down": -0.004157,
-    "close_change": 0.005207,
-    "pct5y": 89.2
+    "close_change": 0.010079,
+    "pct5y": 89.5
   }
 ]
