@@ -1550,13 +1550,13 @@
     "date": "2026-12-25",
     "open": 4.074,
     "high": 4.09,
-    "low": 3.993,
-    "close": 4.003,
-    "volume": 7426759091,
+    "low": 3.992,
+    "close": 4.006,
+    "volume": 9507693675,
     "risk_score": 0,
     "intraday_up": 0.002943,
-    "intraday_down": -0.020844,
-    "close_change": -0.018391,
-    "pct5y": 66.1
+    "intraday_down": -0.021089,
+    "close_change": -0.017656,
+    "pct5y": 66.2
   }
 ]

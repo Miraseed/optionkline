@@ -952,13 +952,13 @@
     "date": "2026-12-31",
     "open": 1.468,
     "high": 1.565,
-    "low": 1.316,
-    "close": 1.317,
-    "volume": 112980683161,
+    "low": 1.306,
+    "close": 1.336,
+    "volume": 119038185241,
     "risk_score": 0,
     "intraday_up": 0.044029,
-    "intraday_down": -0.122081,
-    "close_change": -0.121414,
-    "pct5y": 72.4
+    "intraday_down": -0.128753,
+    "close_change": -0.108739,
+    "pct5y": 73.8
   }
 ]
