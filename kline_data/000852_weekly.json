@@ -8115,13 +8115,13 @@
     "date": "2026-12-25",
     "open": 6141.51,
     "high": 6294.4,
-    "low": 5969.194,
-    "close": 6064.3711,
-    "volume": 56876429183,
-    "risk_score": 0,
+    "low": 5921.39,
+    "close": 5930.476,
+    "volume": 73850513951,
+    "risk_score": -1,
     "intraday_up": 0.026792,
-    "intraday_down": -0.026258,
-    "close_change": -0.010732,
-    "pct5y": 26.6
+    "intraday_down": -0.034056,
+    "close_change": -0.032574,
+    "pct5y": 21.5
   }
 ]

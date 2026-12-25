@@ -4059,13 +4059,13 @@
     "date": "2026-12-25",
     "open": 1.418,
     "high": 1.427,
-    "low": 1.306,
-    "close": 1.336,
-    "volume": 23632711651,
+    "low": 1.291,
+    "close": 1.309,
+    "volume": 29844087771,
     "risk_score": -2,
     "intraday_up": 0.007768,
-    "intraday_down": -0.077684,
-    "close_change": -0.056497,
-    "pct5y": 73.8
+    "intraday_down": -0.088277,
+    "close_change": -0.075565,
+    "pct5y": 72.4
   }
 ]
