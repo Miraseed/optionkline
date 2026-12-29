@@ -88104,13 +88104,13 @@
     "date": "2026-12-29",
     "open": 27864.54,
     "high": 27943.5,
-    "low": 27859.32,
-    "close": 27894.85,
-    "volume": 266547907,
+    "low": 27697.76,
+    "close": 27755.77,
+    "volume": 1010649048,
     "risk_score": 1,
     "intraday_up": 0.000676,
-    "intraday_down": -0.002339,
-    "close_change": -0.001066,
-    "pct5y": 89.4
+    "intraday_down": -0.008124,
+    "close_change": -0.006047,
+    "pct5y": 89.2
   }
 ]
