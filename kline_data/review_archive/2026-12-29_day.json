@@ -1,7 +1,7 @@
 {
   "date": "2026-12-29",
   "session": "day",
-  "generated_at": "2026-12-29 01:59:04",
+  "generated_at": "2026-12-29 08:12:02",
   "items": [
     {
       "code": "510050",
@@ -222,25 +222,25 @@
     {
       "code": "SPX",
       "name": "标普500指数",
-      "spot": 7402.93,
-      "chg": -0.003768,
+      "spot": 7418.97,
+      "chg": -0.001609,
       "ratings": {
         "daily": 1,
         "weekly": 2,
-        "monthly": -1
+        "monthly": 0
       },
       "changes": {
         "daily": -1,
         "weekly": 1,
-        "monthly": 1
+        "monthly": 2
       },
-      "jump": false
+      "jump": true
     },
     {
       "code": "NDX",
       "name": "纳斯达克100指数",
-      "spot": 27781.88,
-      "chg": -0.007914,
+      "spot": 27924.63,
+      "chg": -0.002817,
       "ratings": {
         "daily": 1,
         "weekly": 2,
@@ -270,6 +270,7 @@
     "铁矿石主连 权利金偏贵 (IV/HV 1.408)",
     "港股通红利ETF 月评级跳变 -2→+0",
     "港股通红利ETF 日+周共振风险 (日+2/周+1)",
+    "标普500指数 月评级跳变 -2→+0",
     "纳斯达克100指数 月评级跳变 -3→-1"
   ]
 }
