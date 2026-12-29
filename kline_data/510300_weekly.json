@@ -9713,14 +9713,14 @@
   {
     "date": "2027-01-01",
     "open": 3.97,
-    "high": 3.985,
+    "high": 4.002,
     "low": 3.964,
-    "close": 3.971,
-    "volume": 717073123,
+    "close": 3.988,
+    "volume": 1747303587,
     "risk_score": -1,
-    "intraday_up": 0.00176,
+    "intraday_up": 0.006033,
     "intraday_down": -0.003519,
-    "close_change": -0.00176,
-    "pct5y": 64.9
+    "close_change": 0.002514,
+    "pct5y": 65.6
   }
 ]
