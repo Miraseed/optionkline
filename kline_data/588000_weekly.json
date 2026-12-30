@@ -4072,13 +4072,13 @@
     "date": "2027-01-01",
     "open": 1.301,
     "high": 1.312,
-    "low": 1.279,
-    "close": 1.289,
-    "volume": 9746496575,
+    "low": 1.265,
+    "close": 1.29,
+    "volume": 14876177052,
     "risk_score": -2,
     "intraday_up": 0.002292,
-    "intraday_down": -0.022918,
-    "close_change": -0.015279,
-    "pct5y": 71.7
+    "intraday_down": -0.033613,
+    "close_change": -0.014515,
+    "pct5y": 71.9
   }
 ]

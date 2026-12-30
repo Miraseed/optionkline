@@ -14484,14 +14484,14 @@
   {
     "date": "2027-01-01",
     "open": 2.823,
-    "high": 2.839,
+    "high": 2.878,
     "low": 2.815,
-    "close": 2.833,
-    "volume": 941764129,
+    "close": 2.876,
+    "volume": 1718759366,
     "risk_score": 0,
-    "intraday_up": 0.0046,
+    "intraday_up": 0.018401,
     "intraday_down": -0.003892,
-    "close_change": 0.002477,
-    "pct5y": 72.3
+    "close_change": 0.017693,
+    "pct5y": 76.7
   }
 ]

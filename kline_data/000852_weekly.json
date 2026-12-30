@@ -8128,13 +8128,13 @@
     "date": "2027-01-01",
     "open": 5900.146,
     "high": 5978.613,
-    "low": 5855.226,
-    "close": 5933.7245,
-    "volume": 17112529890,
-    "risk_score": -1,
+    "low": 5808.8945,
+    "close": 5879.3884,
+    "volume": 35181771351,
+    "risk_score": -2,
     "intraday_up": 0.008117,
-    "intraday_down": -0.012689,
-    "close_change": 0.000548,
-    "pct5y": 21.6
+    "intraday_down": -0.020501,
+    "close_change": -0.008614,
+    "pct5y": 20.3
   }
 ]
