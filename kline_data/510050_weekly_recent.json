@@ -1549,14 +1549,14 @@
   {
     "date": "2027-01-01",
     "open": 2.823,
-    "high": 2.878,
+    "high": 2.899,
     "low": 2.815,
-    "close": 2.876,
-    "volume": 1718759366,
+    "close": 2.893,
+    "volume": 2583828572,
     "risk_score": 0,
-    "intraday_up": 0.018401,
+    "intraday_up": 0.025832,
     "intraday_down": -0.003892,
-    "close_change": 0.017693,
-    "pct5y": 76.7
+    "close_change": 0.023708,
+    "pct5y": 78.1
   }
 ]

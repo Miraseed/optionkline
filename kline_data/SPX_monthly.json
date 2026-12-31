@@ -5763,12 +5763,12 @@
     "open": 7368.47,
     "high": 7436.59,
     "low": 6885.91,
-    "close": 7331.44,
-    "volume": 64779383255,
+    "close": 7285.24,
+    "volume": 65088550802,
     "risk_score": -1,
     "intraday_up": 0.012507,
     "intraday_down": -0.062469,
-    "close_change": -0.001809,
-    "pct5y": 88.6
+    "close_change": -0.0081,
+    "pct5y": 88.0
   }
 ]
