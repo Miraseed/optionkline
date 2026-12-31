@@ -25093,13 +25093,13 @@
     "date": "2027-01-01",
     "open": 7395.0,
     "high": 7422.55,
-    "low": 7276.81,
-    "close": 7285.24,
-    "volume": 5982740071,
+    "low": 7217.92,
+    "close": 7265.61,
+    "volume": 7824180197,
     "risk_score": 1,
     "intraday_up": -0.001128,
-    "intraday_down": -0.02074,
-    "close_change": -0.019606,
+    "intraday_down": -0.028665,
+    "close_change": -0.022248,
     "pct5y": 88.0
   }
 ]

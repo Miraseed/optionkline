@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
-  "session": "night",
-  "generated_at": "2026-12-31 23:31:12",
+  "date": "2027-01-01",
+  "session": "day",
+  "generated_at": "2027-01-01 05:22:14",
   "items": [
     {
       "code": "510050",
@@ -222,25 +222,25 @@
     {
       "code": "SPX",
       "name": "标普500指数",
-      "spot": 7285.24,
-      "chg": -0.006302,
+      "spot": 7265.61,
+      "chg": -0.008979,
       "ratings": {
         "daily": 0,
         "weekly": 1,
-        "monthly": -1
+        "monthly": -2
       },
       "changes": {
         "daily": 0,
         "weekly": 0,
-        "monthly": 1
+        "monthly": 0
       },
       "jump": false
     },
     {
       "code": "NDX",
       "name": "纳斯达克100指数",
-      "spot": 27319.17,
-      "chg": -0.008565,
+      "spot": 27264.36,
+      "chg": -0.010554,
       "ratings": {
         "daily": 0,
         "weekly": 1,
